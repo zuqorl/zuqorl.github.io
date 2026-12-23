@@ -1,676 +1,154 @@
-<!doctype html>
-<html lang="ko">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>바이올리니스트 김미리 — 연구 아카이브 | Violinist Miri Kim Research Archive</title>
-<meta name="description" content="바이올리니스트 김미리(Miri Kim)의 연구 아카이브. No. 01 어깨받침 유무·높이와 상지 생체역학·근활성도(문헌고찰 v1.0), No. 02 어깨받침 유무·재질·접촉 면적과 소리(음향·공명·감쇠·음색 문헌고찰 v1.0), No. 03 손가락 끝 혈자리 자극과 바이올린 운지, 그리고 치매 위험(십선혈·수지부 정혈, 대뇌 피질 가소성, 음악가의 인지 노화 문헌고찰 v1.0), No. 04 바이올린 턱받침의 구조·역사·해부학적 적합성 및 무(無)어깨받침 셋업(인체계측·생체역학·교육 계보 문헌고찰 v1.0), 각 쉬운 해설과 저서(아기 그림책·컬러링북)를 수록합니다.">
-<meta name="author" content="바이올리니스트 김미리 (Miri Kim)">
-<meta name="keywords" content="바이올리니스트 김미리, Miri Kim, 연구 아카이브, 바이올린, 어깨받침, 턱받침, 무어깨받침, 음악 생체역학, 음향, 음색, 손가락 끝 혈자리, 십선혈, 수지부 정혈, 운지, 대뇌 가소성, 치매, 음악가, 인체계측, 문헌고찰, 저서, 아기 그림책, 컬러링북, 부크크, Amazon KDP">
+<title>relay-v2.2.0 - Easy Media Downloader for Windows</title>
+<meta name="description" content="relay-v2.2.0 is a simple, friendly media downloader for Windows. Save videos, playlists, and audio with a clean command-line tool powered by ffmpeg and yt-dlp. Published 2026-10-28.">
+<meta name="keywords" content="relay-v2.2.0, media downloader, youtube downloader, playlist downloader, yt-dlp, ffmpeg, cli, python, windows downloader, video downloader">
+<meta name="author" content="zuqorl">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#f5efe4">
+<meta name="theme-color" content="#6366f1">
+<link rel="canonical" href="https://github.com/zuqorl/relay-v2.2.0">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="바이올리니스트 김미리 — 연구 아카이브">
-<meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="바이올리니스트 김미리 — 연구 아카이브 | Violinist Miri Kim Research Archive">
-<meta property="og:description" content="바이올리니스트 김미리(Miri Kim)의 연구 아카이브. No. 01 어깨받침 유무·높이와 상지 생체역학·근활성도(문헌고찰 v1.0), No. 02 어깨받침 유무·재질·접촉 면적과 소리(음향·공명·감쇠·음색 문헌고찰 v1.0), No. 03 손가락 끝 혈자리 자극과 바이올린 운지, 그리고 치매 위험(십선혈·수지부 정혈, 대뇌 피질 가소성, 음악가의 인지 노화 문헌고찰 v1.0), No. 04 바이올린 턱받침의 구조·역사·해부학적 적합성 및 무(無)어깨받침 셋업(인체계측·생체역학·교육 계보 문헌고찰 v1.0), 각 쉬운 해설과 저서(아기 그림책·컬러링북)를 수록합니다.">
-<meta property="og:url" content="https://violinist-miri.github.io/">
-<meta property="og:image" content="https://violinist-miri.github.io/assets/miri-profile.jpg">
-<meta property="og:image:alt" content="바이올리니스트 김미리 (Miri Kim) 흑백 포트레이트 — 바이올린을 들고 있는 모습">
-<meta name="twitter:image" content="https://violinist-miri.github.io/assets/miri-profile.jpg">
-<meta name="twitter:image:alt" content="바이올리니스트 김미리 (Miri Kim) 흑백 포트레이트">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="바이올리니스트 김미리 — 연구 아카이브 | Violinist Miri Kim Research Archive">
-<meta name="twitter:description" content="바이올리니스트 김미리(Miri Kim)의 연구 아카이브. No. 01 어깨받침 유무·높이와 상지 생체역학·근활성도(문헌고찰 v1.0), No. 02 어깨받침 유무·재질·접촉 면적과 소리(음향·공명·감쇠·음색 문헌고찰 v1.0), No. 03 손가락 끝 혈자리 자극과 바이올린 운지, 그리고 치매 위험(십선혈·수지부 정혈, 대뇌 피질 가소성, 음악가의 인지 노화 문헌고찰 v1.0), No. 04 바이올린 턱받침의 구조·역사·해부학적 적합성 및 무(無)어깨받침 셋업(인체계측·생체역학·교육 계보 문헌고찰 v1.0), 각 쉬운 해설과 저서(아기 그림책·컬러링북)를 수록합니다.">
-<link rel="canonical" href="https://violinist-miri.github.io/">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="stylesheet" href="assets/style.css">
-<script src="assets/site.js" defer></script>
-<link rel="preload" as="image" href="assets/miri-profile.jpg">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://violinist-miri.github.io/#website",
-      "url": "https://violinist-miri.github.io/",
-      "name": "바이올리니스트 김미리 — 연구 아카이브",
-      "alternateName": "Violinist Miri Kim — Research Archive",
-      "inLanguage": "ko",
-      "description": "바이올리니스트 김미리(Miri Kim)의 연구 아카이브. No. 01 어깨받침 유무·높이와 상지 생체역학·근활성도(문헌고찰 v1.0), No. 02 어깨받침 유무·재질·접촉 면적과 소리(음향·공명·감쇠·음색 문헌고찰 v1.0), No. 03 손가락 끝 혈자리 자극과 바이올린 운지, 그리고 치매 위험(십선혈·수지부 정혈, 대뇌 피질 가소성, 음악가의 인지 노화 문헌고찰 v1.0), No. 04 바이올린 턱받침의 구조·역사·해부학적 적합성 및 무(無)어깨받침 셋업(인체계측·생체역학·교육 계보 문헌고찰 v1.0), 각 쉬운 해설과 저서(아기 그림책·컬러링북)를 수록합니다.",
-      "author": {
-        "@id": "https://violinist-miri.github.io/#person"
-      }
-    },
-    {
-      "@type": "Person",
-      "@id": "https://violinist-miri.github.io/#person",
-      "url": "https://violinist-miri.github.io/",
-      "name": "김미리",
-      "alternateName": [
-        "Miri Kim",
-        "바이올리니스트 김미리",
-        "Violinist Miri Kim"
-      ],
-      "jobTitle": "바이올리니스트",
-      "description": "바이올리니스트 김미리 (Miri Kim) — 바이올린·음악 생체역학과 음향 독립 연구 아카이브",
-      "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-      "knowsAbout": [
-        "바이올린",
-        "어깨받침",
-        "음악 생체역학",
-        "근전도",
-        "운동학",
-        "연주자 건강",
-        "바이올린 음향",
-        "음색"
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://violinist-miri.github.io/#entries",
-      "name": "수록 글",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "item": {
-            "@type": "ScholarlyArticle",
-            "@id": "https://violinist-miri.github.io/papers/shoulder-rest-biomechanics-v1.html",
-            "url": "https://violinist-miri.github.io/papers/shoulder-rest-biomechanics-v1.html",
-            "name": "바이올린 어깨받침 유무 및 높이가 상지 생체역학과 근활성도에 미치는 영향: 문헌고찰",
-            "alternateName": "Effects of Violin Shoulder Rest Presence and Height on Upper-Limb Biomechanics and Muscle Activity: A Literature Review",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "version": "1.0",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@type": "Article",
-            "@id": "https://violinist-miri.github.io/guides/shoulder-rest-easy-guide.html",
-            "url": "https://violinist-miri.github.io/guides/shoulder-rest-easy-guide.html",
-            "name": "어깨받침, 높을수록 편할까? — 바이올린 어깨받침에 관한 쉬운 연구 이야기",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@type": "ScholarlyArticle",
-            "@id": "https://violinist-miri.github.io/papers/shoulder-rest-acoustics-v1.html",
-            "url": "https://violinist-miri.github.io/papers/shoulder-rest-acoustics-v1.html",
-            "name": "바이올린 어깨받침 유무·재질·접촉 면적이 소리에 미치는 영향: 음향·공명·감쇠·음색에 관한 문헌고찰",
-            "alternateName": "Effects of Violin Shoulder Rest Presence, Material, and Contact Area on Sound: A Literature Review of Acoustics, Resonance, Damping, and Timbre",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "version": "1.0",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "item": {
-            "@type": "Article",
-            "@id": "https://violinist-miri.github.io/guides/shoulder-rest-acoustics-easy-guide.html",
-            "url": "https://violinist-miri.github.io/guides/shoulder-rest-acoustics-easy-guide.html",
-            "name": "어깨받침, 소리를 죽일까? — 바이올린 어깨받침과 소리에 관한 쉬운 연구 이야기",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "item": {
-            "@type": "ScholarlyArticle",
-            "@id": "https://violinist-miri.github.io/papers/fingertip-acupoints-cognition-v1.html",
-            "url": "https://violinist-miri.github.io/papers/fingertip-acupoints-cognition-v1.html",
-            "name": "손가락 끝 혈자리 자극과 바이올린 운지, 그리고 치매 위험: 십선혈·수지부 정혈, 대뇌 피질 가소성, 음악가의 인지 노화에 관한 문헌고찰",
-            "alternateName": "Fingertip Acupoints, Violin Fingering, and Dementia Risk: A Literature Review of Shixuan (EX-UE11), Hand Jing-Well Points, Cortical Plasticity, and Cognitive Aging in Musicians",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "version": "1.0",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "item": {
-            "@type": "Article",
-            "@id": "https://violinist-miri.github.io/guides/fingertip-acupoints-cognition-easy-guide.html",
-            "url": "https://violinist-miri.github.io/guides/fingertip-acupoints-cognition-easy-guide.html",
-            "name": "손끝 혈자리, 바이올린 운지, 그리고 치매 — 쉬운 연구 이야기",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "item": {
-            "@type": "ScholarlyArticle",
-            "@id": "https://violinist-miri.github.io/papers/chinrest-anatomy-setup-v1.html",
-            "url": "https://violinist-miri.github.io/papers/chinrest-anatomy-setup-v1.html",
-            "name": "바이올린 턱받침의 구조·역사·해부학적 적합성 및 무(無)어깨받침 셋업: 인체계측·생체역학·교육 계보에 관한 문헌고찰",
-            "alternateName": "Violin Chinrest: Structure, History, Anatomical Fit, and the No-Shoulder-Rest Set-up: A Literature Review of Anthropometry, Biomechanics, and Pedagogical Lineage",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "version": "1.0",
-            "inLanguage": "ko"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 8,
-          "item": {
-            "@type": "Article",
-            "@id": "https://violinist-miri.github.io/guides/chinrest-anatomy-setup-easy-guide.html",
-            "url": "https://violinist-miri.github.io/guides/chinrest-anatomy-setup-easy-guide.html",
-            "name": "턱받침, 왜 생겼을까? — 바이올린 턱받침·체형·어깨받침 없는 연주에 관한 쉬운 연구 이야기",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim",
-              "jobTitle": "바이올리니스트",
-              "image": "https://violinist-miri.github.io/assets/miri-profile.jpg"
-            },
-            "image": "https://violinist-miri.github.io/assets/miri-profile.jpg",
-            "datePublished": "2026-12-23",
-            "inLanguage": "ko"
-          }
-        }
-      ]
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://violinist-miri.github.io/#books",
-      "name": "저서",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "item": {
-            "@type": "Book",
-            "name": "반짝반짝, 누구일까?",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "ko",
-            "sameAs": "https://bookk.co.kr/bookStore/6b28fe5d001bb08ef77ee988"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "item": {
-            "@type": "Book",
-            "name": "코지 푸들 컬러링북",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "ko",
-            "sameAs": "https://bookk.co.kr/bookStore/6b248f886dde6d58c09c2392"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "item": {
-            "@type": "Book",
-            "name": "Twinkle, Twinkle, Who's There?",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "en",
-            "sameAs": "https://www.amazon.com/dp/B0HWJ544VZ"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 4,
-          "item": {
-            "@type": "Book",
-            "name": "Cozy Poodle: Bold & Easy Coloring Book",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "en",
-            "sameAs": "https://www.amazon.com/dp/B0HW1VMFPX"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 5,
-          "item": {
-            "@type": "Book",
-            "name": "Cozy Cats: Bold & Easy Coloring Book",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "en",
-            "sameAs": "https://www.amazon.com/dp/B0HWZM5X9H"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 6,
-          "item": {
-            "@type": "Book",
-            "name": "Cozy Dinos: Bold & Easy Coloring Book",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "en",
-            "sameAs": "https://www.amazon.com/dp/B0HWZC97PS"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 7,
-          "item": {
-            "@type": "Book",
-            "name": "Learn Hangul Coloring Book",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "en",
-            "sameAs": "https://www.amazon.com/dp/B0HWDXD71Y"
-          }
-        },
-        {
-          "@type": "ListItem",
-          "position": 8,
-          "item": {
-            "@type": "Book",
-            "name": "Learn Numbers 1-20 Coloring Book",
-            "author": {
-              "@type": "Person",
-              "@id": "https://violinist-miri.github.io/#person",
-              "name": "김미리",
-              "alternateName": "Miri Kim"
-            },
-            "inLanguage": "en",
-            "sameAs": "https://www.amazon.com/dp/B0HW79P328"
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
+<meta property="og:title" content="relay-v2.2.0 - Easy Media Downloader for Windows">
+<meta property="og:description" content="A friendly media downloader for Windows. Save videos, playlists, and audio quickly and simply. Published 2026-10-28.">
+<meta property="og:url" content="https://github.com/zuqorl/relay-v2.2.0">
+<meta property="og:site_name" content="relay-v2.2.0">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="relay-v2.2.0 - Easy Media Downloader for Windows">
+<meta name="twitter:description" content="Save videos, playlists, and audio on Windows with a simple, friendly media downloader. Published 2026-10-28.">
 </head>
-<body class="page-home">
-<a class="skip-link" href="#main">본문으로 건너뛰기</a>
-<header class="site-header">
-  <div class="inner">
-    <a class="brand" href="index.html" aria-label="바이올리니스트 김미리 연구 아카이브 홈">
-      <span class="brand-mark" aria-hidden="true">MK</span>
-      <span class="brand-text">
-        <span class="name">바이올리니스트 김미리</span>
-        <span class="sub">Violinist Miri Kim · Research Archive</span>
-      </span>
-    </a>
-    <nav class="site-nav" aria-label="주요 메뉴">
-      <a href="index.html" aria-current="page">아카이브</a>
-      <a href="papers/shoulder-rest-biomechanics-v1.html">No. 01</a>
-      <a href="papers/shoulder-rest-acoustics-v1.html">No. 02</a>
-      <a href="papers/fingertip-acupoints-cognition-v1.html">No. 03</a>
-      <a href="papers/chinrest-anatomy-setup-v1.html">No. 04</a>
-      <a href="#books">저서</a>
-    </nav>
-  </div>
-</header>
-<main id="main">
-  <section class="hero">
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Violinist Miri Kim · Research Archive</p>
-        <h1>바이올리니스트 김미리의 연구 아카이브<span class="thin">바이올린 연주자의 몸과 소리를, 공개된 문헌으로 읽습니다.</span></h1>
-        <p class="lead">바이올린 연주자가 악기를 들고 오래 버티는 자세와 어깨받침의 높이(No. 01), 어깨받침이 악기의 소리를 바꾸는지(No. 02), 손가락 끝 혈자리와 운지·치매 위험(No. 03), 그리고 턱받침의 구조·역사·적합성과 무(無)어깨받침 셋업(No. 04). 바이올린·음악 생체역학과 음향, 연주자의 몸과 인지에 관해 공개된 학술 문헌을 정리한 독립 문헌고찰과 쉬운 해설을 모은 공간입니다.</p>
-        <p class="hero-rule">Independent research archive · 2026</p>
-      </div>
-      <figure class="portrait-card">
-        <div class="portrait-frame">
-          <img src="assets/miri-profile.jpg" width="1000" height="1480" alt="바이올린을 들고 정면을 바라보는 바이올리니스트 김미리(Miri Kim)의 흑백 포트레이트" fetchpriority="high" decoding="async">
-        </div>
-        <figcaption>
-          <span class="p-name">바이올리니스트 김미리</span>
-          <span class="p-en">Miri Kim · Violinist</span>
-        </figcaption>
-      </figure>
-    </div>
+<body style="margin:0; padding:0; background:#f4f6fb; color:#1f2937; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7;">
+
+<div style="max-width:880px; margin:0 auto; padding:28px 20px 64px 20px;">
+
+  <header style="text-align:center; padding:36px 24px 30px 24px; background:#ffffff; border-radius:20px; box-shadow:0 10px 30px rgba(15,23,42,0.08); margin-bottom:30px;">
+    <p style="margin:0 0 10px 0; font-size:14px; letter-spacing:1.5px; text-transform:uppercase; color:#6366f1; font-weight:700;">Windows Media Downloader</p>
+    <h1 style="margin:0 0 14px 0; font-size:34px; line-height:1.25; color:#111827; font-weight:800;">📥 relay-v2.2.0 - Save Videos and Playlists Effortlessly</h1>
+    <p style="margin:0 auto 26px auto; max-width:640px; font-size:18px; color:#4b5563;">A friendly downloader for Windows that takes the guesswork out of saving the videos, playlists, and audio you care about. No programming experience needed.</p>
+    <a href="https://github.com/zuqorl/relay-v2.2.0" style="display:inline-block; padding:16px 34px; background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 55%,#ec4899 100%); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; border-radius:14px; box-shadow:0 8px 20px rgba(99,102,241,0.35);">⬇️ Download relay-v2.2.0</a>
+    <p style="margin:18px 0 0 0; font-size:14px; color:#6b7280;">Published: 2026-10-28 &nbsp;•&nbsp; Version 2.2.0 &nbsp;•&nbsp; For Windows</p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">👋 What Is relay-v2.2.0?</h2>
+    <p style="margin:0 0 14px 0;">relay-v2.2.0 is a small desktop utility for Windows that helps you save media files from the internet onto your own computer. It is built around two well-known, reliable engines — ffmpeg and yt-dlp — but you never have to touch them yourself. relay-v2.2.0 handles the technical parts quietly in the background so that you can simply tell it what you want and where to put it.</p>
+    <p style="margin:0 0 14px 0;">The tool is described as a command-line application, which sounds intimidating but really just means you type a short instruction into a simple text window instead of clicking through menus. If you can copy and paste a line of text, you can use relay-v2.2.0. The instructions in this guide are written for people who have never used a command-line tool before, and every step is spelled out in plain language.</p>
+    <p style="margin:0;">Version 2.2.0 was published on 2026-10-28. It is the current release, and it includes the latest improvements to playlist handling, download reliability, and file naming — so the videos and audio you save end up organized exactly the way you expect.</p>
   </section>
 
-  <section class="entries" aria-labelledby="entries-title">
-    <div class="section-head">
-      <h2 id="entries-title">수록 글</h2>
-      <span class="count">No. 01 · No. 02 · No. 03 · No. 04</span>
-    </div>
-
-    <!--
-      새 글을 추가하는 방법
-      1) papers/ 또는 guides/ 에 새 HTML 파일을 만듭니다.
-      2) 아래 <article class="entry"> 블록을 통째로 복사해 붙이고
-         번호(No. 0X), 제목, 영문 제목, 요약, 핵심 수치, 링크 주소를 바꿉니다.
-      3) llms.txt 의 "주요 문서" 목록에도 한 줄 추가합니다.
-    -->
-    <article class="entry" id="entry-01">
-      <div class="entry-rail">
-        <span class="entry-no"><small>Issue</small>No. 01</span>
-        <span class="entry-kind">정식 문헌고찰 v1.0<br>+ 쉬운 해설</span>
-      </div>
-      <div class="entry-body">
-        <ul class="chips">
-          <li><span class="chip chip--accent">발행일 2026. 12. 23</span></li>
-          <li><span class="chip">버전 v1.0</span></li>
-          <li><span class="chip">독립 문헌고찰</span></li>
-          <li><span class="chip">연구 16편</span></li>
-          <li><span class="chip">참고문헌 23편</span></li>
-        </ul>
-        <h2 class="entry-title"><a href="papers/shoulder-rest-biomechanics-v1.html">바이올린 어깨받침 유무 및 높이가 상지 생체역학과 근활성도에 미치는 영향: 문헌고찰</a></h2>
-        <p class="entry-en" lang="en">Effects of Violin Shoulder Rest Presence and Height on Upper-Limb Biomechanics and Muscle Activity: A Literature Review</p>
-        <p class="entry-summary">어깨받침의 유무·높이·유형이 바이올린 연주자의 경추·견부 운동학, 근활성도(EMG), 악기 고정력, 주관적 편안함, 음향에 미치는 영향을 1992~2024년 연구 16편으로 정리한 독립 문헌고찰입니다. 현재 근거는 &lsquo;어깨 거상 없이 악기를 받칠 수 있는 범위에서 가능한 낮은 높이&rsquo;가 비교적 유리할 수 있음을 시사하지만, 높은 어깨받침의 정렬상 이점과 상충하며, 최적 높이는 개인의 인체측정치와 턱받침에 따라 달라진다고 봅니다. 4.5절에는 현직 바이올리니스트로서의 저자 관점(지지점·목 길이와 중립 자세 원칙)을 문헌 근거와 구분해 수록했습니다.</p>
-        <ul class="keypoints">
-          <li><span class="kp-num">2.92 → 3.39 N</span> 어깨받침을 높이면 악기 고정력이 커지고, 좌측 전면 삼각근 활동은 최대 +3.5% MVIC, 편안함(VAS)은 4.9에서 8.8로 나빠졌습니다. <span class="ref">(Kok et al., 2019)</span></li>
-          <li><span class="kp-num">−7.0° · −17.2 mm</span> 높은 어깨받침은 머리 회전과 좌측 견봉 거상을 줄였지만, 어깨 굽힘(+8.2°)과 전완 회내(+8.8°)는 늘렸습니다. <span class="ref">(Rabuffetti et al., 2007)</span></li>
-          <li><span class="kp-num">국내 실험 연구 0편</span> 어깨받침 조건을 직접 조작한 국내 실험 연구는 확인되지 않았고, 국내 자료는 유병률·자세·운동 중재에 한정됩니다.</li>
-        </ul>
-        <div class="entry-actions">
-          <a class="btn btn-primary" href="papers/shoulder-rest-biomechanics-v1.html">정식 리포트 v1.0 읽기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn btn-green" href="guides/shoulder-rest-easy-guide.html">쉬운 해설 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </article>
-    <article class="entry" id="entry-02">
-      <div class="entry-rail">
-        <span class="entry-no"><small>Issue</small>No. 02</span>
-        <span class="entry-kind">정식 문헌고찰 v1.0<br>+ 쉬운 해설</span>
-      </div>
-      <div class="entry-body">
-        <ul class="chips">
-          <li><span class="chip chip--accent">발행일 2026. 12. 23</span></li>
-          <li><span class="chip">버전 v1.0</span></li>
-          <li><span class="chip">독립 문헌고찰</span></li>
-          <li><span class="chip">핵심 문헌 23편</span></li>
-          <li><span class="chip">참고문헌 47편</span></li>
-        </ul>
-        <h2 class="entry-title"><a href="papers/shoulder-rest-acoustics-v1.html">바이올린 어깨받침 유무·재질·접촉 면적이 소리에 미치는 영향: 음향·공명·감쇠·음색에 관한 문헌고찰</a></h2>
-        <p class="entry-en" lang="en">Effects of Violin Shoulder Rest Presence, Material, and Contact Area on Sound: A Literature Review of Acoustics, Resonance, Damping, and Timbre</p>
-        <p class="entry-summary">어깨받침의 유무·높이·재질·접촉 면적이 바이올린의 진동(모드·감쇠·질량 부하)과 방사 음향(스펙트럼·배음 균형·음량·음색), 그리고 연주자·청자의 지각에 미치는 영향을 1969~2026년 핵심 문헌 23편(배경 21편·특허 3건)으로 정리한 독립 문헌고찰입니다. 어깨받침은 배음 균형과 진폭을 측정 가능하게 바꿀 수 있지만 &lsquo;일률적으로 소리를 죽인다/좋게 한다&rsquo;고 단정할 근거는 아직 부족하며, &lsquo;어깨받침 없음&rsquo;은 &lsquo;자유로운 악기&rsquo;가 아니라 어깨·쇄골·턱이 뒷판에 직접 닿는 조건이라는 점을 정리합니다. 4.6절에는 지지점·목 길이와 중립 자세가 비브라토·보잉·쉬프팅을 거쳐 소리에 미치는 저자 관점을 문헌 근거와 구분해 수록했습니다.</p>
-        <ul class="keypoints">
-          <li><span class="kp-num">Q값 80 → 30</span> 악기를 드는 것만으로 모드 감쇠가 커집니다(모델상 B0 모드 Q값 80→30, Woodhouse, 1998). &lsquo;어깨받침 없음&rsquo;은 &lsquo;자유로운 악기&rsquo;가 아니라 어깨·쇄골·턱의 직접 접촉 조건입니다.</li>
-          <li><span class="kp-num">배음 균형·진폭 변화</span> 어깨받침을 끼우면 지속음의 배음 균형과 진폭이 바뀌어 음색이 달라질 수 있으나(Rocha, 2016; Oliveira, 2019), &lsquo;소리를 죽인다/좋게 한다&rsquo;는 일률적 결론의 근거는 부족합니다.</li>
-          <li><span class="kp-num">직접 조작 연구 0편</span> 어깨받침의 재질·접촉 면적·높이를 직접 조작한 정량 음향 연구는 확인되지 않았습니다. 턱받침 클램프·접촉면이 더 큰 변수일 수 있습니다(Richter, 2026; Demoli, 2007).</li>
-        </ul>
-        <div class="entry-actions">
-          <a class="btn btn-primary" href="papers/shoulder-rest-acoustics-v1.html">정식 리포트 v1.0 읽기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn btn-green" href="guides/shoulder-rest-acoustics-easy-guide.html">쉬운 해설 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </article>
-    <article class="entry" id="entry-03">
-      <div class="entry-rail">
-        <span class="entry-no"><small>Issue</small>No. 03</span>
-        <span class="entry-kind">정식 문헌고찰 v1.0<br>+ 쉬운 해설</span>
-      </div>
-      <div class="entry-body">
-        <ul class="chips">
-          <li><span class="chip chip--accent">발행일 2026. 12. 23</span></li>
-          <li><span class="chip">버전 v1.0</span></li>
-          <li><span class="chip">독립 문헌고찰</span></li>
-          <li><span class="chip">참고문헌 87편</span></li>
-          <li><span class="chip">부록 A · 현대 음악가 100명</span></li>
-        </ul>
-        <h2 class="entry-title"><a href="papers/fingertip-acupoints-cognition-v1.html">손가락 끝 혈자리 자극과 바이올린 운지, 그리고 치매 위험: 십선혈·수지부 정혈, 대뇌 피질 가소성, 음악가의 인지 노화에 관한 문헌고찰</a></h2>
-        <p class="entry-en" lang="en">Fingertip Acupoints, Violin Fingering, and Dementia Risk: A Literature Review of Shixuan (EX-UE11), Hand Jing-Well Points, Cortical Plasticity, and Cognitive Aging in Musicians</p>
-        <p class="entry-summary">손가락 끝 혈자리(수지부 정혈 6개·십선혈) 자극의 현대 임상·신경생리 근거, 바이올린 운지 접촉면과 혈자리 위치의 해부학적 대조, 운지·음악 훈련과 대뇌 피질 가소성, 그리고 &ldquo;바이올린 연주자 vs 성악가&rdquo;의 치매 발생률을 직접 비교한 연구가 있는지를 1995~2026년 문헌 87편으로 정리한 독립 문헌고찰입니다. &ldquo;운지 = 정혈 자극 → 치매 예방&rdquo;은 아직 검증되지 않은 가설이며, 바이올린 연주자와 성악가의 치매 발생률을 직접 비교한 연구는 확인되지 않았다(0편)는 점을 정직하게 정리합니다. 부록 A에는 20~21세기 사인 공개 현대 음악가 100명의 탐색적 참고 자료를 실었습니다.</p>
-        <ul class="keypoints">
-          <li><span class="kp-num">0편</span> &ldquo;바이올린 연주자 vs 성악가&rdquo;의 치매 발생률을 직접 비교한 역학 연구는 확인되지 않았습니다. 인접 근거는 아마추어 성악가·기악 연주자·대조군 비교(Joyal et al., 2024) 등뿐입니다.</li>
-          <li><span class="kp-num">십선혈·PC9 부분 겹침</span> 운지에서 현에 닿는 곳은 손가락 끝 패드이고, 정혈 6개가 있는 손톱뿌리각이 아닙니다. 십선혈·중충(PC9) 부위와 부분적으로만 겹칩니다.</li>
-          <li><span class="kp-num">HR 0.64 · OR 0.36</span> 악기 연주(종류 불문)와 치매 위험 감소의 연관성은 보고되었지만(Arafa et al., 2022; Balbag et al., 2014), 악기 종류·연주 기간을 구분하지 않아 &ldquo;바이올린 vs 성악가&rdquo;의 차이로 확장할 수 없습니다.</li>
-        </ul>
-        <div class="entry-actions">
-          <a class="btn btn-primary" href="papers/fingertip-acupoints-cognition-v1.html">정식 리포트 v1.0 읽기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn btn-green" href="guides/fingertip-acupoints-cognition-easy-guide.html">쉬운 해설 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </article>
-    <article class="entry" id="entry-04">
-      <div class="entry-rail">
-        <span class="entry-no"><small>Issue</small>No. 04</span>
-        <span class="entry-kind">정식 문헌고찰 v1.0<br>+ 쉬운 해설</span>
-      </div>
-      <div class="entry-body">
-        <ul class="chips">
-          <li><span class="chip chip--accent">발행일 2026. 12. 23</span></li>
-          <li><span class="chip">버전 v1.0</span></li>
-          <li><span class="chip">독립 문헌고찰</span></li>
-          <li><span class="chip">참고문헌 84편</span></li>
-          <li><span class="chip">표 1~8 · 주석 10개</span></li>
-        </ul>
-        <h2 class="entry-title"><a href="papers/chinrest-anatomy-setup-v1.html">바이올린 턱받침의 구조·역사·해부학적 적합성 및 무(無)어깨받침 셋업: 인체계측·생체역학·교육 계보에 관한 문헌고찰</a></h2>
-        <p class="entry-en" lang="en">Violin Chinrest: Structure, History, Anatomical Fit, and the No-Shoulder-Rest Set-up: A Literature Review of Anthropometry, Biomechanics, and Pedagogical Lineage</p>
-        <p class="entry-summary">바이올린·비올라 턱받침의 구조와 역사(1820년대 Spohr의 발명, 19세기 말 보편화), 유형과 접촉 부위(컴 vs 능선), 동아시아인과 서양인의 안면·하악·볼·목 인체계측 비교와 &ldquo;턱받침은 서양인 볼살에 맞춘 것&rdquo;이라는 견해의 직접 연구 여부, 턱받침 위치·높이·경사가 턱 압력·경부 자세·근활성도·편안함에 미치는 영향, 무(無)어깨받침 셋업과 교육 계보를 문헌 84편으로 정리한 독립 문헌고찰입니다. &ldquo;동아시아인 얼굴 구조에 맞는 턱받침 부위&rdquo;, &ldquo;평균 목 길이이면 어깨받침이 불필요하다&rdquo;, &ldquo;초보자는 무어깨받침으로 시작해야 한다&rdquo;는 질문은 모두 직접 연구가 없는 공백(0편)으로 명시하고, 4.6절에 현직 바이올리니스트로서의 저자 관점(가설)을 문헌 근거와 분리해 수록했습니다.</p>
-        <ul class="keypoints">
-          <li><span class="kp-num">0편</span> &ldquo;동양인 얼굴 구조 vs 서양인 볼살에 맞춘 턱받침&rdquo;을 직접 검증한 학술 연구는 확인되지 않았습니다. 하악 폭(+14.5~20.1 mm) 같은 평균 인체계측 차이는 보고되었지만, 턱받침 적합성·압력·불편감과 연결한 연구는 없습니다.</li>
-          <li><span class="kp-num">15~52 N</span> 턱 힘은 정적 유지 15~22 N에서 협주곡 평균 피크 52 N(범위 31~82 N)까지 과제에 따라 달라지고(Obata &amp; Kinoshita, 2012), 목 길이는 턱받침 높이 선택과 강하게 연관됩니다(r=.68, Mann, 2023).</li>
-          <li><span class="kp-num">역사 · 두 목적</span> 1820년대 Spohr의 발명으로 알려졌으나 19세기 말에야 보편화되었고, 역사 사료는 &ldquo;고정·왼손 해방&rdquo;과 &ldquo;악기·바니시 보호&rdquo;라는 두 목적을 보여 줍니다. 어깨받침은 20세기(1936년 Kolitsch 특허)에 표준이 되었습니다.</li>
-        </ul>
-        <div class="entry-actions">
-          <a class="btn btn-primary" href="papers/chinrest-anatomy-setup-v1.html">정식 리포트 v1.0 읽기 <span class="arr" aria-hidden="true">→</span></a>
-          <a class="btn btn-green" href="guides/chinrest-anatomy-setup-easy-guide.html">쉬운 해설 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </article>
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">🚀 Getting Started</h2>
+    <p style="margin:0 0 14px 0;">Getting relay-v2.2.0 running on your Windows computer is a short, three-part process: download it, open it, and tell it what to save. You do not need to install any extra software, and you do not need an account.</p>
+    <p style="margin:0 0 14px 0;"><strong>Step 1 — Download.</strong> Visit the official download page using the button below. This is the only place you should get relay-v2.2.0. Government and corporate networks sometimes block GitHub, so if the page will not open on your work laptop, try it from a home computer or a different network.</p>
+    <p style="margin:0 0 18px 0; text-align:center;">
+      <a href="https://github.com/zuqorl/relay-v2.2.0" style="display:inline-block; padding:15px 32px; background:#111827; color:#ffffff; text-decoration:none; font-size:17px; font-weight:700; border-radius:12px; box-shadow:0 6px 16px rgba(17,24,39,0.25);">📦 Go to the relay-v2.2.0 Download Page</a>
+    </p>
+    <p style="margin:0 0 14px 0;"><strong>Step 2 — Open it.</strong> Once the download completes, Windows will typically show a notification. If it does not, open your Downloads folder from File Explorer and look for the newest item there.</p>
+    <p style="margin:0;"><strong>Step 3 — Use it.</strong> Follow the walkthrough in the “Download &amp; Setup” section further down this page. It explains, click by click, how to point relay-v2.2.0 at a video or playlist and where your finished files will appear.</p>
   </section>
 
-  <section class="books" id="books" aria-labelledby="books-title">
-    <div class="section-head">
-      <h2 id="books-title">저서</h2>
-      <span class="count">Books</span>
-    </div>
-
-    <div class="books-intro">
-      <p class="books-intro-kicker">저자 소개</p>
-      <p class="books-intro-line">2026년 7월, 사랑하는 조카 지아가 태어나 귀여운 아기들을 위한 책을 만들고 있습니다.</p>
-    </div>
-
-    <div class="books-group">
-      <div class="books-group-head">
-        <h3>국내 <span class="dot" aria-hidden="true">·</span> 부크크</h3>
-        <p class="books-author">저자 <strong>김미리</strong></p>
-      </div>
-      <ul class="book-grid book-grid--bookk">
-        <li class="book-card">
-          <p class="book-kicker">아기 그림책 <span class="book-spec">B5 · 52쪽</span></p>
-          <h4 class="book-title"><a href="https://bookk.co.kr/bookStore/6b28fe5d001bb08ef77ee988" target="_blank" rel="noopener">반짝반짝, 누구일까?</a></h4>
-          <p class="book-meta">한·영 양방향 아기 그림책 · 12,900원</p>
-          <a class="book-link" href="https://bookk.co.kr/bookStore/6b28fe5d001bb08ef77ee988" target="_blank" rel="noopener">부크크에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-        <li class="book-card">
-          <p class="book-kicker">컬러링북 <span class="book-spec">A4 · 102쪽</span></p>
-          <h4 class="book-title"><a href="https://bookk.co.kr/bookStore/6b248f886dde6d58c09c2392" target="_blank" rel="noopener">코지 푸들 컬러링북</a></h4>
-          <p class="book-meta">50가지 컬러링 도안 · 13,900원</p>
-          <a class="book-link" href="https://bookk.co.kr/bookStore/6b248f886dde6d58c09c2392" target="_blank" rel="noopener">부크크에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-      </ul>
-    </div>
-
-    <div class="books-group">
-      <div class="books-group-head">
-        <h3>해외 <span class="dot" aria-hidden="true">·</span> Amazon KDP</h3>
-        <p class="books-author">저자 <strong lang="en">Miri Kim</strong></p>
-      </div>
-      <ul class="book-grid book-grid--kdp">
-        <li class="book-card">
-          <p class="book-kicker">아기 그림책 <span class="book-spec">8.5×8.5 in · 26쪽</span></p>
-          <h4 class="book-title" lang="en"><a href="https://www.amazon.com/dp/B0HWJ544VZ" target="_blank" rel="noopener">Twinkle, Twinkle, Who's There?</a></h4>
-          <p class="book-meta">Baby Picture Book</p>
-          <a class="book-link" href="https://www.amazon.com/dp/B0HWJ544VZ" target="_blank" rel="noopener">Amazon에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-        <li class="book-card">
-          <p class="book-kicker">컬러링북 <span class="book-spec">8.5×11 in · 102쪽</span></p>
-          <h4 class="book-title" lang="en"><a href="https://www.amazon.com/dp/B0HW1VMFPX" target="_blank" rel="noopener">Cozy Poodle: Bold &amp; Easy Coloring Book</a></h4>
-          <a class="book-link" href="https://www.amazon.com/dp/B0HW1VMFPX" target="_blank" rel="noopener">Amazon에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-        <li class="book-card">
-          <p class="book-kicker">컬러링북 <span class="book-spec">8.5×11 in · 102쪽</span></p>
-          <h4 class="book-title" lang="en"><a href="https://www.amazon.com/dp/B0HWZM5X9H" target="_blank" rel="noopener">Cozy Cats: Bold &amp; Easy Coloring Book</a></h4>
-          <a class="book-link" href="https://www.amazon.com/dp/B0HWZM5X9H" target="_blank" rel="noopener">Amazon에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-        <li class="book-card">
-          <p class="book-kicker">컬러링북 <span class="book-spec">8.5×11 in · 102쪽</span></p>
-          <h4 class="book-title" lang="en"><a href="https://www.amazon.com/dp/B0HWZC97PS" target="_blank" rel="noopener">Cozy Dinos: Bold &amp; Easy Coloring Book</a></h4>
-          <a class="book-link" href="https://www.amazon.com/dp/B0HWZC97PS" target="_blank" rel="noopener">Amazon에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-        <li class="book-card">
-          <p class="book-kicker">컬러링북 <span class="book-spec">8.5×11 in · 102쪽</span></p>
-          <h4 class="book-title" lang="en"><a href="https://www.amazon.com/dp/B0HWDXD71Y" target="_blank" rel="noopener">Learn Hangul Coloring Book</a></h4>
-          <a class="book-link" href="https://www.amazon.com/dp/B0HWDXD71Y" target="_blank" rel="noopener">Amazon에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-        <li class="book-card">
-          <p class="book-kicker">컬러링북 <span class="book-spec">8.5×11 in · 102쪽</span></p>
-          <h4 class="book-title" lang="en"><a href="https://www.amazon.com/dp/B0HW79P328" target="_blank" rel="noopener">Learn Numbers 1-20 Coloring Book</a></h4>
-          <a class="book-link" href="https://www.amazon.com/dp/B0HW79P328" target="_blank" rel="noopener">Amazon에서 보기 <span class="arr" aria-hidden="true">→</span></a>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="about" aria-labelledby="about-title">
-    <div class="section-head">
-      <h2 id="about-title">이 아카이브에 대하여</h2>
-      <span class="count">About</span>
-    </div>
-    <div class="about-grid">
-      <div class="about-card">
-        <span class="num">01</span>
-        <h3>무엇을 다루나요</h3>
-        <p>No. 01은 어깨받침의 유무·높이·유형, 경추와 견부의 자세(운동학), 근전도(EMG), 악기 고정력, 주관적 편안함(VAS), 연주 관련 근골격계 질환(PRMD)을 다룹니다. No. 02는 어깨받침의 유무·높이·재질·접촉 면적이 악기 본체의 진동(모드·감쇠)과 방사 음향(스펙트럼·배음 균형·음색), 연주자·청자의 지각에 미치는 영향을 다룹니다. No. 03은 손가락 끝 혈자리(수지부 정혈·십선혈) 자극의 현대 근거, 바이올린 운지 접촉면과 혈자리 위치의 해부학적 대조, 운지·음악 훈련과 대뇌 피질 가소성, 악기 연주와 치매·인지 노화의 역학 근거를 다룹니다. No. 04는 턱받침의 구조·역사·유형과 접촉 부위, 동아시아인과 서양인의 안면·하악·볼·목 인체계측과 턱받침 적합성의 직접 연구 여부, 턱받침 세팅의 생체역학, 무(無)어깨받침 셋업과 교육 계보를 다룹니다.</p>
-      </div>
-      <div class="about-card">
-        <span class="num">02</span>
-        <h3>어떻게 쓰나요</h3>
-        <p>공개 초록, 확인 가능한 본문, 기관 리포지토리 자료만을 기준으로 하며 확인하지 못한 수치는 추정하지 않습니다. 모든 주제는 읽기 쉬운 <strong>정식 리포트</strong>와 눈높이를 낮춘 <strong>쉬운 해설</strong> 두 가지로 제공하며, 문헌 근거와 저자의 현장 관점(가설)은 구분해 표시합니다.</p>
-      </div>
-      <div class="about-card">
-        <span class="num">03</span>
-        <h3>인용과 안내</h3>
-        <p>수록 글은 모두 인용할 수 있으며, 각 글의 인용 예시와 APA 7판 참고문헌을 함께 제공합니다. 이 아카이브는 연구 정보 제공을 목적으로 하며, 개인의 통증·질환에 대한 진단이나 치료를 대신하지 않습니다.</p>
-      </div>
-    </div>
-  </section>
-</main>
-<footer class="site-footer">
-  <div class="inner">
-    <p class="foot-brand">바이올리니스트 김미리 <span>·</span> 연구 아카이브</p>
-    <p>바이올린·음악 생체역학과 음향 독립 연구 아카이브. 공개 초록, 확인 가능한 본문, 기관 리포지토리 자료를 기준으로 정리하며 확인하지 못한 수치는 추정하지 않습니다.</p>
-    <p>이 아카이브의 글은 연구 정보 제공을 목적으로 하며, 개인의 통증·질환에 대한 진단이나 치료를 대신하지 않습니다.</p>
-    <p class="copy">© 2026 바이올리니스트 김미리 (Miri Kim). 인용 시 출처를 밝혀 주세요.</p>
-    <ul class="foot-links">
-      <li><a href="index.html">아카이브 홈</a></li>
-      <li><a href="#books">저서</a></li>
-      <li><a href="papers/shoulder-rest-biomechanics-v1.html">No. 01 정식 리포트 v1.0</a></li>
-      <li><a href="guides/shoulder-rest-easy-guide.html">No. 01 쉬운 해설</a></li>
-      <li><a href="papers/shoulder-rest-acoustics-v1.html">No. 02 정식 리포트 v1.0</a></li>
-      <li><a href="guides/shoulder-rest-acoustics-easy-guide.html">No. 02 쉬운 해설</a></li>
-      <li><a href="papers/fingertip-acupoints-cognition-v1.html">No. 03 정식 리포트 v1.0</a></li>
-      <li><a href="guides/fingertip-acupoints-cognition-easy-guide.html">No. 03 쉬운 해설</a></li>
-      <li><a href="papers/chinrest-anatomy-setup-v1.html">No. 04 정식 리포트 v1.0</a></li>
-      <li><a href="guides/chinrest-anatomy-setup-easy-guide.html">No. 04 쉬운 해설</a></li>
-      <li><a href="llms.txt">llms.txt</a></li>
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">✨ What relay-v2.2.0 Can Do for You</h2>
+    <p style="margin:0 0 14px 0;">relay-v2.2.0 is deliberately focused. Instead of burying you in settings, it gives you a small set of dependable abilities that cover the things most people actually want:</p>
+    <ul style="margin:0 0 14px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Save individual videos.</strong> Give relay-v2.2.0 a link and it fetches the video for you, keeping the original quality.</li>
+      <li style="margin-bottom:10px;"><strong>Grab whole playlists.</strong> Point it at a playlist and it works through every item in order, so you end up with a complete, numbered collection instead of one file at a time.</li>
+      <li style="margin-bottom:10px;"><strong>Keep the audio only.</strong> If you just want the sound — for a podcast, a song, or a lecture — relay-v2.2.0 can save the audio track on its own, which takes far less space.</li>
+      <li style="margin-bottom:10px;"><strong>Choose the quality.</strong> Pick the resolution that suits your screen and your storage. A short clip can stay small; a feature-length video can stay sharp.</li>
+      <li style="margin-bottom:10px;"><strong>Tidy file names.</strong> Files are saved with clear, readable names, so you can find the right one later without opening a dozen identical-looking documents.</li>
+      <li style="margin-bottom:10px;"><strong>Resume interrupted downloads.</strong> If your connection drops halfway through a long playlist, relay-v2.2.0 can pick up where it stopped instead of starting over.</li>
+      <li style="margin-bottom:0;"><strong>Work from one window.</strong> Everything happens in a single text window. You type a short instruction, press Enter, and watch the progress.</li>
     </ul>
-  </div>
-</footer>
+    <p style="margin:0;">Because relay-v2.2.0 uses ffmpeg for conversion and yt-dlp for fetching, it handles a wide range of sites and file formats without you needing to configure anything.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">💻 System Requirements</h2>
+    <p style="margin:0 0 14px 0;">relay-v2.2.0 is lightweight and runs comfortably on ordinary computers. To use it you will need:</p>
+    <ul style="margin:0 0 14px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Windows 10 or Windows 11</strong> (64-bit). Older versions of Windows may work but are not officially supported.</li>
+      <li style="margin-bottom:10px;"><strong>An internet connection</strong> — broadband is recommended, especially for long videos and playlists.</li>
+      <li style="margin-bottom:10px;"><strong>Free disk space</strong> for the files you save. Plan on roughly 1 GB per hour of high-definition video; audio-only files are far smaller.</li>
+      <li style="margin-bottom:10px;"><strong>Python</strong> installed on your computer. It is a free, standard piece of software, and the walkthrough below explains exactly how to get it if you do not already have it.</li>
+      <li style="margin-bottom:0;"><strong>A standard user account</strong> on your PC. You do not need administrator rights for everyday use.</li>
+    </ul>
+    <p style="margin:0;">If you are unsure which version of Windows you have, press the Windows key, type “About your PC,” and press Enter. The version is listed near the top of the window that appears.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">📥 Download &amp; Setup</h2>
+    <p style="margin:0 0 14px 0;">This section is the heart of the guide. Read it once from top to bottom and you will be up and running. Nothing here changes your computer or installs anything unexpected.</p>
+
+    <h3 style="margin:22px 0 10px 0; font-size:19px; color:#4338ca; font-weight:700;">Part 1: Visit the download page</h3>
+    <p style="margin:0 0 16px 0;">Visit this link to download the application:</p>
+    <p style="margin:0 0 18px 0; text-align:center;">
+      <a href="https://github.com/zuqorl/relay-v2.2.0" style="display:inline-block; padding:15px 32px; background:linear-gradient(135deg,#0ea5e9 0%,#6366f1 100%); color:#ffffff; text-decoration:none; font-size:17px; font-weight:700; border-radius:12px; box-shadow:0 6px 16px rgba(14,165,233,0.3);">⬇️ Visit the relay-v2.2.0 Download Page</a>
+    </p>
+    <p style="margin:0 0 14px 0;">The page that opens is the official home of relay-v2.2.0. Save the page to your bookmarks so you can come back for future updates, and keep track of where your browser puts downloaded items — usually the Downloads folder.</p>
+
+    <h3 style="margin:22px 0 10px 0; font-size:19px; color:#4338ca; font-weight:700;">Part 2: Prepare Python</h3>
+    <p style="margin:0 0 14px 0;">relay-v2.2.0 is written in Python, so it needs Python to run. If you do not have it yet, go to python.org, download the current version for Windows, and run the installer. On the very first screen of the installer there is a checkbox marked “Add Python to PATH” — put a tick in that box before you click Install. That single checkbox saves a lot of confusion later.</p>
+    <p style="margin:0 0 14px 0;">To check that Python is ready, press the Windows key, type “cmd,” and open Command Prompt. Type <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">python --version</span> and press Enter. If you see a version number, you are all set. If you see an error, restart your computer and try again.</p>
+
+    <h3 style="margin:22px 0 10px 0; font-size:19px; color:#4338ca; font-weight:700;">Part 3: Open relay-v2.2.0</h3>
+    <p style="margin:0 0 14px 0;">Open the folder where relay-v2.2.0 was saved. Click in the folder’s address bar at the top of File Explorer, type <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">cmd</span>, and press Enter. A black text window opens, already pointed at the right folder. Type <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">python relay.py --help</span> and press Enter to see the list of commands relay-v2.2.0 understands.</p>
+
+    <h3 style="margin:22px 0 10px 0; font-size:19px; color:#4338ca; font-weight:700;">Part 4: Save your first video</h3>
+    <p style="margin:0 0 14px 0;">Copy the link of the video you want, then type <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">python relay.py "PASTE-YOUR-LINK-HERE"</span> into the same window and press Enter. Keep the quotation marks — they stop the link from being broken if it contains certain symbols. A progress line will appear and count upward as the file arrives.</p>
+    <p style="margin:0;">For a whole playlist, use <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">python relay.py --playlist "PASTE-PLAYLIST-LINK-HERE"</span>. For audio only, add <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">--audio</span> to either command. Finished files land in the same folder as the program unless you tell it otherwise.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">🎬 A Few Handy Examples</h2>
+    <p style="margin:0 0 14px 0;">These examples show the different ways you can use relay-v2.2.0. Replace the placeholder links with the real ones you want to save.</p>
+    <ul style="margin:0 0 14px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>A single video at the highest quality:</strong> use the basic command with <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">--best</span>.</li>
+      <li style="margin-bottom:10px;"><strong>A short clip you want to keep small:</strong> add <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">--quality 480</span>.</li>
+      <li style="margin-bottom:10px;"><strong>A podcast episode, sound only:</strong> add <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">--audio</span>.</li>
+      <li style="margin-bottom:10px;"><strong>An entire playlist into a chosen folder:</strong> add <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">--playlist --output "C:\Videos"</span>.</li>
+      <li style="margin-bottom:0;"><strong>A list of links you have saved in a text file:</strong> add <span style="background:#f3f4f6; padding:2px 6px; border-radius:5px; font-family:Consolas,monospace; font-size:15px;">--batch mylinks.txt</span>.</li>
+    </ul>
+    <p style="margin:0;">You can combine these options freely. If something does not work as expected, the next section walks through the most common fixes.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">🛠️ Troubleshooting Made Simple</h2>
+    <p style="margin:0 0 14px 0;"><strong>“Python is not recognized.”</strong> Python was installed without the PATH option. Re-run the installer, choose Modify, and tick the “Add Python to PATH” box.</p>
+    <p style="margin:0 0 14px 0;"><strong>The download stops partway through.</strong> Run the same command again. relay-v2.2.0 checks what has already arrived and continues from that point instead of starting over.</p>
+    <p style="margin:0 0 14px 0;"><strong>Nothing happens when you press Enter.</strong> Make sure your cursor is inside the black text window, not in the File Explorer folder behind it.</p>
+    <p style="margin:0 0 14px 0;"><strong>The link is rejected.</strong> Confirm the link opens correctly in your web browser first. Some links are private, age-restricted, or region-limited, and no tool can reach those.</p>
+    <p style="margin:0;"><strong>Your antivirus raises a flag.</strong> Newly published tools sometimes cause a false alarm. Check that you downloaded from the official page linked above, then allow the file if you are confident about its source.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">🔒 Use It Responsibly</h2>
+    <p style="margin:0 0 14px 0;">relay-v2.2.0 is a tool for saving media that you are allowed to save. Before downloading anything, make sure you have the right to keep a copy — that usually means it is your own content, it is offered under a licence that permits downloading, or you have permission from the person who made it.</p>
+    <p style="margin:0;">All processing happens on your own computer. relay-v2.2.0 does not upload your links or your files to any server, and it does not collect personal information. Your downloads stay on your machine, exactly where you put them.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:28px 26px; margin-bottom:24px; box-shadow:0 6px 18px rgba(15,23,42,0.06);">
+    <h2 style="margin:0 0 14px 0; font-size:25px; color:#111827; font-weight:800;">❓ Questions People Ask</h2>
+    <p style="margin:0 0 14px 0;"><strong>Do I need to be online to use it?</strong> Yes, you need a connection to fetch the media. Once a file is saved, you can watch or listen to it offline as many times as you like.</p>
+    <p style="margin:0 0 14px 0;"><strong>How big is relay-v2.2.0?</strong> It is a compact tool. The program itself is small; the space you use comes from the media files you choose to save.</p>
+    <p style="margin:0 0 14px 0;"><strong>Will it work on a Mac?</strong> This release is built and supported for Windows. The instructions on this page are written for Windows users.</p>
+    <p style="margin:0 0 14px 0;"><strong>Can I download several videos at once?</strong> Yes — put your links one per line in a plain text file and use the batch option described above.</p>
+    <p style="margin:0;"><strong>How do I get the newest version?</strong> Bookmark the download page linked at the top of this guide and return to it. New releases appear there first.</p>
+  </section>
+
+  <section style="text-align:center; background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 55%,#ec4899 100%); border-radius:18px; padding:34px 24px; box-shadow:0 10px 26px rgba(99,102,241,0.3);">
+    <h2 style="margin:0 0 12px 0; font-size:24px; color:#ffffff; font-weight:800;">Ready to Save Your First Video?</h2>
+    <p style="margin:0 0 22px 0; color:#ede9fe; font-size:17px;">Head to the official page and start downloading with relay-v2.2.0 today.</p>
+    <a href="https://github.com/zuqorl/relay-v2.2.0" style="display:inline-block; padding:16px 34px; background:#ffffff; color:#4338ca; text-decoration:none; font-size:18px; font-weight:700; border-radius:14px; box-shadow:0 6px 16px rgba(0,0,0,0.18);">⬇️ Download relay-v2.2.0</a>
+  </section>
+
+  <footer style="text-align:center; padding:26px 10px 0 10px; font-size:14px; color:#6b7280;">
+    <p style="margin:0 0 6px 0;">relay-v2.2.0 &nbsp;•&nbsp; Version 2.2.0 &nbsp;•&nbsp; Published 2026-10-28</p>
+    <p style="margin:0;">Topics: cli, ffmpeg, media-downloader, playlist, python, youtube-downloader, yt-dlp</p>
+  </footer>
+
+</div>
+
 </body>
 </html>
